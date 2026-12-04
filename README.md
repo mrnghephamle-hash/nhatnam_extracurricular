@@ -1,4 +1,4 @@
-# nhatnam_extracurricular
+# Extra curricular activities
 All certificates of every contest I have attended
 
 My gravitation towards the STEM field was influenced at an early age by my father, who had pushed me to take part in mathematics competitions and bought me many books to support my curiosity about the world.
